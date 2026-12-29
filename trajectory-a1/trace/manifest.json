@@ -1,0 +1,62 @@
+{
+  "format": "pc-trace/1",
+  "problem": "PC-2474",
+  "models": [
+    "GPT-6.3 Astra (Max)"
+  ],
+  "harness": "Local Codex",
+  "started": "2026-12-29T11:39:29Z",
+  "ended": "2026-12-29T12:06:09Z",
+  "events": 223,
+  "events_with_time": 223,
+  "complete": false,
+  "omitted": [
+    "Only visible task messages, tool calls and outputs from the selected run. System and developer messages, internal model data, private context, duplicate streams and other sessions excluded.",
+    "Local identifiers, paths and private links masked. Tool and process IDs pseudonymized within this session where recognized. Per-event model/agent metadata not retained.",
+    "Other stages are described separately. No reconstructed messages or missing output inserted.",
+    "Event 14 contains a shortened read of PROOF.md section 2. Event 12 quoted the truncation warning in source code and is unflagged per the frozen audit.",
+    "Shortened or potentially shortened outputs at seq 14.",
+    "Source provenance and first-pass removals inherited from the frozen pc-trace/1 export. The removed counts here describe only the second pass.",
+    "At 10 and 12 private discussions and handoffs are withheld, including 15 of 17 already masked links. At 13 and 165 the quoted request is withheld. At 14 the two public record bodies are withheld. At 16 and 18 a public repository UUID was masked as a precaution. Machine details and search paths are masked at 21, 23, 49 and 102. A packaging filter at 216 contains path masks.",
+    "External text and search results withheld at 40, 42, 104, 110, 112, 116, 118, 121, 123, 125, 127, 129, 147, 168, 172, 174. Queries, local calculations and diagnostic errors are retained. The source of a web reference may no longer be present.",
+    "Chunk identifiers removed. Poll arguments and OS process numbers relabelled. The 89 directory rows include 8 with human-readable file sizes. Counts include masks applied before excerpts were withheld.",
+    "Repeated receipt metadata replaced by references to support/TH1-runs.tsv at all 28 result events. The transcript retains scientific output, including failed attempts."
+  ],
+  "removed": {
+    "receipt": 1,
+    "owner": 5,
+    "directory listing": 89,
+    "private link": 17,
+    "session uid": 2,
+    "process label": 20,
+    "temporary path": 4,
+    "local path": 2,
+    "project path": 3,
+    "chunk": 21,
+    "private discussion": 6,
+    "chat metadata": 6,
+    "private handoff": 2,
+    "private archive location": 1,
+    "private quotation": 2,
+    "external records": 1,
+    "publication URL": 2,
+    "host memory": 2,
+    "receipt metadata": 28,
+    "CPU details": 1,
+    "search path": 2,
+    "poll label": 16,
+    "external content": 16,
+    "uptime": 1,
+    "OS process": 8,
+    "web reference": 6
+  },
+  "unreadable_lines": 0,
+  "kind": "session",
+  "sources": [
+    {
+      "file": "source-01.jsonl",
+      "sha256": "ab26c899b0b00b91691813719e78269e5069dd79b9a1f15eec51818e41f5d647",
+      "records": 911
+    }
+  ]
+}
