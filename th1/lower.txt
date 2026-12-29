@@ -1,0 +1,20 @@
+r=1188732291/1000000000 center sum norm (diagnostic) [0.9999999998491664,0.9999999998526689] quadrature error bound 3.488187215830468e-11 mixed allowance bound 1.573272067068766e-11
+depth 0 leaves 101
+depth 1 leaves 88
+depth 2 leaves 64
+depth 3 leaves 49
+depth 4 leaves 45
+depth 5 leaves 46
+depth 6 leaves 41
+depth 7 leaves 46
+depth 8 leaves 42
+depth 9 leaves 41
+depth 10 leaves 44
+depth 11 leaves 47
+depth 12 leaves 53
+depth 13 leaves 44
+depth 14 leaves 45
+depth 15 leaves 69
+depth 16 leaves 28
+nodes 1066 visited rectangles 1148 area 2199023255552/1099511627776
+PASS. Uniform strict bound below one on 1<=q<=2, 0<=s<=2.

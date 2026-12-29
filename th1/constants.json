@@ -1,0 +1,14 @@
+{
+  "determinants_lower": [
+    1.3783902118807347e-07,
+    4.070138590055709e-06
+  ],
+  "aspect_upper": 0.98342636544,
+  "dilation_remainder_upper": 2.419350697674419,
+  "delay_second_upper": 7.06908384,
+  "log_aspect_second_upper": 148.9297871232,
+  "both_perp_upper": 0.5682991430412389,
+  "t_lower": "1188732291/500000000",
+  "t_upper": "1188732291101/500000000000",
+  "width": "101/500000000000"
+}

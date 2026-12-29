@@ -1,0 +1,17 @@
+{
+  "t_max": "1188732291101/500000000000",
+  "half_width": "11887322911/10000000000",
+  "radius": "1/1000000000000",
+  "strength": "1/1000000",
+  "gamma_max": "1/3750000",
+  "cutoff": 1000,
+  "step": "1/14",
+  "image_bound": 9.996647601668358e-12,
+  "sampled_energy_tail_bound": 0.0012279385944496848,
+  "response_tail_bound": 1.8419134173982023e-11,
+  "total_error": 2.8415781775658383e-11,
+  "normalized_phase_min": 0.9452073047364249,
+  "normalized_covariance_min": 0.3264707513296621,
+  "ratio_squared_min": 1.000000000400851,
+  "ppt_margin_min": 5.698699282742094e-23
+}

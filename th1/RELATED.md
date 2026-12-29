@@ -1,0 +1,30 @@
+# Problem, sources and scope
+
+Checked on 29 December 2026 UTC for PC2474-TH1. The threshold is a subproblem of a particular prescribed-source channel. The original problem asks for an operational calculation and a comparison of gravitational descriptions. A sharp time threshold for one geometry does not resolve every realization of that problem or the wider PC-4 question.
+
+## Public records
+
+The [problem page](https://openrsi.foundation/openrsi-physics/commons/p/PC-002474/) and [PC-2474 record](https://openrsi.foundation/openrsi-physics/data/records/PC-002474.json) agree with the supplied statement. The [accepted solutions index](https://openrsi.foundation/openrsi-physics/data/commons_contributions.json) returned one entry for PC-2474, [Qingyun Qian, issue 3112](https://github.com/OpenRSI-Foundation/physics-commons/issues/3112). The [PCR-3112 record, version 1](https://openrsi.foundation/openrsi-physics/data/records/r/PCR-3112.json) reports grade C, accepted 19 December 2026. Its check was limited, in particular on switching and the radiation estimate. I consulted the [prescribed source and hold calculation at the pinned revision](https://raw.githubusercontent.com/QingyunQian/OpenProblemHunter/1a5091b92a8e44ac81cc11d8a3039a2b7ee21f89/problems/PC-002474-recoiling-interferometers/proof.md). That model has two moving locations per laboratory and an actuator. The coefficient 24 of its fifth-power hold law is prior work. The single radial generator about one fixed center used here is an essential restriction. The exterior averaging in (3) requires disjoint bounding balls and a single radial generator in each.
+
+All-state issue searches for `PC-2474`, `PC-002474` and “scalar metric modes” found no additional relevant submission. The separate PCR-3112 thread JSON returned HTTP 404. The problem and result JSON files were accessible over direct HTTPS. The [project instructions](https://openrsi.foundation/openrsi-physics/join.txt) were consulted. No submission, license agreement, public release or external review was made.
+
+## Mathematical and physical comparisons
+
+| Source consulted | Relevant prior content | Role here |
+|---|---|---|
+| [Fragkos, Kopp and Pikovski, 2206.00558v2](https://arxiv.org/abs/2206.00558), [§IV](https://arxiv.org/pdf/2206.00558) | Supplementary conditions with matter and comparison of descriptions | Background to the conserved-source channel. No new polarization claim. |
+| [Hu, Hu, Yu and Wu, 2001.05116v2](https://arxiv.org/abs/2001.05116), [Eq. (37)](https://arxiv.org/pdf/2001.05116#page=7) | Axial frequency polynomial in the real susceptibility for resonant, initially entangled objects | The real kernel up to sign and normalization is known. The threshold problem here involves the vacuum covariance and two separately controlled histories. |
+| [Szańkowski, Trippenbach and Cywiński, 1507.03897v1](https://arxiv.org/pdf/1507.03897v1#page=2), Eq. (5) | Joint coherences have opposite cross-noise signs | The cancellation in a log ratio is known. TH1 directly uses the covariance. |
+| [Horodecki, Horodecki and Horodecki, quant-ph/9605038v2](https://arxiv.org/abs/quant-ph/9605038) | Partial transpose characterizes separability for two qubits | Standard theorem used in §1. |
+| [Sugiyama, Matsumura and Yamamoto, 2308.03093v2](https://arxiv.org/pdf/2308.03093#page=5), Eq. (15) and Appendix B | Partial transpose and bounds relating vacuum fluctuations and phases | The finite-amplitude criterion has a direct precedent. The one-direction case is distinguished in the appendix. |
+| [Hidaka, Iso and Shimada, 2211.09441v1](https://arxiv.org/pdf/2211.09441#page=28), one-way causal influence | Relativistic scalar field and two spins | Related causal exclusion. TH1 includes configurations with two nonzero directed responses. |
+| [Matsui, 2607.20867v1](https://arxiv.org/pdf/2607.20867#page=4), §§IV–V, and [2610.35253v1](https://arxiv.org/pdf/2610.35253), commutator witness | Radiative overlap, quadrupole estimate and constraints on the antisymmetric response | The central quantity optimized here contains the symmetric phase, together with the cross covariance. |
+| [Trenggana and Zen, 2606.12901v3](https://arxiv.org/abs/2606.12901), abstract | Coherent contribution to entanglement of massive trapped oscillators | Different dynamics and noise assumptions. The abstract was used for scope only. |
+| [Dyda, Kuznetsov and Kwaśnicki, 1509.08529v1](https://arxiv.org/pdf/1509.08529#page=12), Theorem 3, Eq. (42) | Weighted polynomial diagonalization on the ball | Both parities for dimension one and exponent five. The required special case and domain are proved in §2. |
+| NIST DLMF [§10.9](https://dlmf.nist.gov/10.9) and [§10.12](https://dlmf.nist.gov/10.12) | Poisson integral and Bessel generating series | Fourier coordinates and residual test in §§2 and 6. |
+
+The [main manuscript](../submission/PROOF.md), §§1–3A and Eq. (16), and the [duration supplement](../supplement/DURATION.md), §§1–5, are the immediate local sources. The axial transfer, loss normalization, weighted basis, estimates 158 and 43, amplitude-ray criterion and old finite witness all predate this research. The normalization and finite arithmetic in constants.py build on that supplement. The use of a single real projection angle and an energy basis preceded the numerical search.
+
+The proposed advance relative to those inputs is the compact reduction at level one, strict dilation crossing, finite-matrix limit with an explicit uniform error, the distinction between an energy maximizer and regular sources, and the two new numerical certificates. A targeted search of public records and arXiv literature on radiation, causal transfer, gravitationally mediated entanglement and switching is not an exhaustive priority search. The search does not establish absolute priority.
+
+For implementation assumptions see the [GMP 6.3.0 manual, integer conversion](https://gmplib.org/gmp-man-6.3.0.pdf#page=39), [MPFR 4.2.2 manual, rounding semantics and trigonometric functions](https://www.mpfr.org/mpfr-current/mpfr.html) and [GCC optimization options](https://gcc.gnu.org/onlinedocs/gcc/Optimize-Options.html).
